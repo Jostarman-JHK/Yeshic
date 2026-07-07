@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>그렘드컨밴션 모바일 초대장</title>
+
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="그렘드컨밴션 모바일 초대장" />
+  <meta property="og:description" content="이태오 & 김담애 결혼식에 초대합니다. 2026년 10월 30일 금요일 낮 12시 30분, 그렘드컨밴션 1층 마르티홀." />
+  <meta property="og:image" content="preview_og.png" />
+  <meta property="og:url" content="https://jostarman-jhk.github.io/grand-convention/" />
+  <meta name="twitter:card" content="summary_large_image" />
+
+  <style>
+    :root {
+      --bg:#f8f1e9; --paper:#fffdf9; --ink:#5f4c3e; --soft:#9a8473; --line:#e6d7c7; --btn:#f3e8dc;
+    }
+    * { box-sizing:border-box; }
+    body {
+      margin:0;
+      background:var(--bg);
+      color:var(--ink);
+      font-family:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Noto Sans KR","Malgun Gothic",sans-serif;
+      line-height:1.7;
+    }
+    .wrap {
+      max-width:540px;
+      margin:0 auto;
+      min-height:100vh;
+      background:var(--paper);
+      box-shadow:0 0 32px rgba(60,40,25,.12);
+    }
+    .main-image {
+      display:block;
+      width:100%;
+      height:auto;
+    }
+    .section {
+      padding:34px 28px;
+      border-top:1px solid var(--line);
+      text-align:center;
+    }
+    h1 {
+      margin:0 0 10px;
+      font-size:31px;
+      font-weight:400;
+      letter-spacing:.11em;
+    }
+    h2 {
+      margin:0 0 18px;
+      font-size:21px;
+      font-weight:400;
+      letter-spacing:.08em;
+    }
+    .date { color:var(--soft); font-size:16px; margin-bottom:4px; }
+    .venue { font-size:15px; }
+    .message { margin:0; font-size:15px; color:#705f52; }
+    .info-list { display:grid; gap:12px; margin-top:18px; text-align:left; }
+    .info {
+      border:1px solid var(--line);
+      background:#fbf5ee;
+      border-radius:14px;
+      padding:14px 16px;
+    }
+    .info strong { display:block; margin-bottom:3px; color:var(--ink); }
+    .btns { display:grid; grid-template-columns:1fr 1fr; gap:10px; margin-top:20px; }
+    .btn {
+      display:block;
+      border:1px solid var(--line);
+      background:var(--btn);
+      color:var(--ink);
+      text-decoration:none;
+      border-radius:999px;
+      padding:12px 10px;
+      font-size:14px;
+      cursor:pointer;
+    }
+    button.btn { width:100%; font-family:inherit; }
+    .copy-box {
+      margin-top:18px;
+      padding:14px;
+      border:1px solid var(--line);
+      border-radius:14px;
+      background:#fbf5ee;
+      font-size:14px;
+      color:var(--soft);
+    }
+    .footer { padding:32px 28px 44px; text-align:center; color:var(--soft); font-size:13px; }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <img class="main-image" src="invitation_main.jpg" alt="이태오 김담애 모바일 청첩장" />
+
+    <section class="section">
+      <h1>이태오 & 김담애</h1>
+      <div class="date">2026.10.30 FRI PM 12:30</div>
+      <div class="venue">그렘드컨밴션 1층 마르티홀</div>
+    </section>
+
+    <section class="section">
+      <h2>초대합니다</h2>
+      <p class="message">
+        저희 두 사람이 사랑의 결실을 맺게 되었습니다.<br>
+        소중한 분들을 모시고 그 시작을 함께하고자 합니다.<br>
+        귀한 걸음으로 축복해 주시면 감사하겠습니다.
+      </p>
+    </section>
+
+    <section class="section">
+      <h2>일정 안내</h2>
+      <div class="info-list">
+        <div class="info"><strong>날짜</strong>2026년 10월 30일 금요일</div>
+        <div class="info"><strong>시간</strong>낮 12시 30분</div>
+        <div class="info"><strong>장소</strong>그렘드컨밴션 1층 마르티홀</div>
+      </div>
+      <div class="btns">
+        <a class="btn" href="https://map.naver.com/" target="_blank" rel="noopener">네이버 지도</a>
+        <a class="btn" href="https://map.kakao.com/" target="_blank" rel="noopener">카카오맵</a>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2>마음 전하실 곳</h2>
+      <p class="message">
+        참석이 어려우신 분들을 위해<br>
+        마음 전하실 곳을 준비했습니다.
+      </p>
+      <div class="btns">
+        <button class="btn" onclick="copyText('이태오 000-0000-0000')">신랑측 복사</button>
+        <button class="btn" onclick="copyText('김담애 000-0000-0000')">신부측 복사</button>
+      </div>
+      <div class="copy-box">계좌/연락처는 임시값입니다. 실제 정보로 교체하세요.</div>
+    </section>
+
+    <div class="footer">
+      이태오 & 김담애<br>
+      소중한 날, 함께해 주세요.
+    </div>
+  </main>
+
+  <script>
+    function copyText(text) {
+      navigator.clipboard.writeText(text).then(function(){ alert("복사되었습니다."); })
+      .catch(function(){ alert(text); });
+    }
+  </script>
+</body>
+</html>
